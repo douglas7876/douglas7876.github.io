@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Douglas Dyson | Portfolio</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <!-- Fonts that look like your Canva ones -->
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <canvas id="bg3d"></canvas>
+
+   <!-- HERO / START SCREEN -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1 lang="en">Welcome,</h1>
+      <h1 lang="ms">Selamat datang,</h1>
+      <p class="hero-intro" lang="en">Hi, I'm Douglas Dyson, a Software Engineering student from Sabah, Malaysia. I build web systems and turn game cutscenes into cinematic story edits.</p>
+      <p class="hero-intro" lang="ms">Hai, saya Douglas Dyson, pelajar Kejuruteraan Perisian dari Sabah, Malaysia. Saya membina sistem web dan menjadikan cutscene permainan sebagai suntingan cerita sinematik.</p>
+
+      <div class="hero-social">
+        <a href="https://github.com/douglas7876" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/douglas-dyson-laimin-85080b343" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="https://www.tiktok.com/@wkwkky2" target="_blank" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="mailto:douglasdyson58@gmail.com" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+      </div>
+
+      <button class="start-btn" id="startBtn">
+        <span lang="en">Explore my portfolio</span>
+        <span lang="ms">Terokai portfolio saya</span>
+        <span class="arrow">→</span>
+      </button>
+    </div>
+
+    <div id="beach-bg"></div>
+  </section>
+
+  <!-- DOCK NAVIGATION -->
+  <nav class="dock">
+    <span class="dock-indicator" id="dockIndicator"></span>
+
+    <button class="home-btn" id="homeBtn" aria-label="Home">
+      <svg viewBox="0 0 24 24" width="20" height="20">
+        <path d="M3 11 12 3l9 8M5 9.5V21h5v-6h4v6h5V9.5"
+              fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </button>
+
+    <a href="#about"><span class="icon">👤</span> <span lang="en">Who am I</span><span lang="ms">Siapa Saya</span></a>
+    <a href="#projects"><span class="icon">💻</span> <span lang="en">Projects</span><span lang="ms">Projek</span></a>
+    <a href="#edits"><span class="icon">🎬</span> <span lang="en">My Edits</span><span lang="ms">Suntingan</span></a>
+    <a href="#education"><span class="icon">🎓</span> <span lang="en">Education</span><span lang="ms">Pendidikan</span></a>
+    <a href="#contact"><span class="icon">✉️</span> <span lang="en">Contact</span><span lang="ms">Hubungi</span></a>
+
+    <button class="lang-switch" id="langBtn" aria-label="Switch language">
+      <span class="opt">EN</span>
+      <span class="opt">BM</span>
+    </button>
+  </nav>
+  <!-- WHO AM I -->
+  <section id="about" class="about">
+    <div class="about-text">
+      <h2><span lang="en">Who am I</span><span lang="ms">Siapa Saya</span></h2>
+      <p class="hi"><span lang="en">Hi, I'm Douglas Dyson</span><span lang="ms">Hai, saya Douglas Dyson</span></p>
+      <p class="role" lang="en">Software Engineering Student · Web Developer · Video Editor</p>
+      <p class="role" lang="ms">Pelajar Kejuruteraan Perisian · Pembangun Web · Penyunting Video</p>
+
+      <p lang="en">A Diploma in ICT (Software Engineering) student at Asia Pacific University, originally from Sabah. I build web systems, explore cybersecurity, and experiment with AI tools, and in my free time I turn game cutscenes into cinematic story edits.</p>
+      <p lang="ms">Pelajar Diploma ICT (Kejuruteraan Perisian) di Asia Pacific University, berasal dari Sabah. Saya membina sistem web, meneroka keselamatan siber dan bereksperimen dengan alat AI. Pada masa lapang, saya menjadikan cutscene permainan video sebagai suntingan cerita sinematik.</p>
+
+      <p class="open-title"><span lang="en">Open to roles in</span><span lang="ms">Terbuka untuk jawatan dalam bidang</span></p>
+      <div class="chips">
+        <span><span lang="en">Web Development</span><span lang="ms">Pembangunan Web</span></span>
+        <span><span lang="en">Software Development</span><span lang="ms">Pembangunan Perisian</span></span>
+        <span><span lang="en">Cybersecurity</span><span lang="ms">Keselamatan Siber</span></span>
+      </div>
+
+      <p class="open-title"><span lang="en">Also open to</span><span lang="ms">Juga terbuka untuk</span></p>
+      <div class="chips">
+        <span><span lang="en">IT Support</span><span lang="ms">Sokongan IT</span></span>
+        <span><span lang="en">Networking</span><span lang="ms">Rangkaian</span></span>
+        <span><span lang="en">Video Editing</span><span lang="ms">Suntingan Video</span></span>
+      </div>
+
+      <p class="note" lang="en">Internship during my studies, full-time after I graduate. Long-term goal: becoming an AI developer.</p>
+      <p class="note" lang="ms">Latihan industri semasa belajar, kerja sepenuh masa selepas tamat pengajian. Matlamat jangka panjang: menjadi pembangun AI.</p>
+
+      <div class="buttons">
+        <a href="#projects" class="btn"><span lang="en">View my projects</span><span lang="ms">Lihat projek saya</span></a>
+        <a href="cv.pdf" class="btn" download><span lang="en">Download CV</span><span lang="ms">Muat turun CV</span></a>
+        <a href="#contact" class="btn"><span lang="en">Contact</span><span lang="ms">Hubungi</span></a>
+      </div>
+    </div>
+
+    <div class="about-emoji" id="island-bg"></div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="projects" data-p="0">
+    <div class="projects-left">
+      <h2><span lang="en">My Projects</span><span lang="ms">Projek Saya</span></h2>
+
+      <div class="paper-stack">
+        <span class="tape"></span>
+
+        <article class="paper active">
+          <span class="paper-num"><span lang="en">01 · Personal Project · 2026</span><span lang="ms">01 · Projek Peribadi · 2026</span></span>
+          <h3><span lang="en">AI-Assisted Network Lab</span><span lang="ms">Makmal Rangkaian Berbantukan AI</span></h3>
+          <ul lang="en">
+            <li>Installed and configured an open-source MCP server that connects Claude AI to Cisco Packet Tracer, so the AI can read network lab topologies</li>
+            <li>Set up Python 3.13 on Windows and fixed a PATH conflict with the Microsoft Store app alias</li>
+            <li>Found why the integration wasn't loading (the app read its config from a different folder) and updated the correct config file, with a backup</li>
+          </ul>
+          <ul lang="ms">
+            <li>Memasang dan mengkonfigurasi pelayan MCP sumber terbuka yang menghubungkan Claude AI dengan Cisco Packet Tracer, supaya AI boleh membaca topologi makmal rangkaian</li>
+            <li>Memasang Python 3.13 di Windows dan membetulkan konflik PATH dengan alias aplikasi Microsoft Store</li>
+            <li>Mengenal pasti punca integrasi tidak berfungsi (aplikasi membaca konfigurasi dari folder lain) dan mengemas kini fail konfigurasi yang betul, dengan salinan sandaran</li>
+          </ul>
+          <div class="tags"><span>Python</span><span>MCP</span><span>Packet Tracer</span><span>PowerShell</span></div>
+        </article>
+
+        <article class="paper">
+          <span class="paper-num"><span lang="en">02 · Capstone Project · Group</span><span lang="ms">02 · Projek Capstone · Berkumpulan</span></span>
+          <h3><span lang="en">CodeQuest: Gamified E-Learning Platform</span><span lang="ms">CodeQuest: Platform E-Pembelajaran Bergamifikasi</span></h3>
+          <ul lang="en">
+            <li>Worked on the admin side of a web platform where students take computer science courses and earn points and badges</li>
+            <li>Built the admin dashboard, leaderboard and user management pages (search, role filter, warn/ban/unban)</li>
+            <li>Set up the database connection, tested pages in the browser and phpMyAdmin, and fixed errors step by step</li>
+          </ul>
+          <ul lang="ms">
+            <li>Bekerja pada bahagian admin platform web di mana pelajar mengambil kursus sains komputer dan mengumpul mata serta lencana</li>
+            <li>Membina papan pemuka admin, papan pendahulu dan halaman pengurusan pengguna (carian, tapisan peranan, amaran/sekat/nyahsekat)</li>
+            <li>Menyediakan sambungan pangkalan data, menguji halaman dalam pelayar dan phpMyAdmin, serta membetulkan ralat langkah demi langkah</li>
+          </ul>
+          <div class="tags"><span>PHP</span><span>MySQL</span><span>phpMyAdmin</span></div>
+        </article>
+
+        <article class="paper">
+          <span class="paper-num"><span lang="en">03 · Group Assignment</span><span lang="ms">03 · Tugasan Berkumpulan</span></span>
+          <h3><span lang="en">Cyber Security & Forensics</span><span lang="ms">Keselamatan Siber & Forensik</span></h3>
+          <ul lang="en">
+            <li>Set up Windows virtual machines in VMware on an isolated host-only network for safe testing</li>
+            <li>Ran a vulnerability scan with Nessus and documented one high-severity weakness: how it works and how to fix and prevent it</li>
+            <li>Captured and analysed an infected machine's memory with Magnet RAM Capture and Volatility to find suspicious activity</li>
+          </ul>
+          <ul lang="ms">
+            <li>Menyediakan mesin maya Windows dalam VMware pada rangkaian host-only yang terasing untuk ujian yang selamat</li>
+            <li>Menjalankan imbasan kelemahan dengan Nessus dan mendokumentasikan satu kelemahan berisiko tinggi: cara ia berfungsi serta cara membaiki dan mencegahnya</li>
+            <li>Menangkap dan menganalisis memori mesin yang dijangkiti menggunakan Magnet RAM Capture dan Volatility untuk mencari aktiviti mencurigakan</li>
+          </ul>
+          <div class="tags"><span>VMware</span><span>Nessus</span><span>Volatility</span><span>Magnet RAM Capture</span></div>
+        </article>
+
+        <article class="paper">
+          <span class="paper-num"><span lang="en">04 · Assignment Project</span><span lang="ms">04 · Projek Tugasan</span></span>
+          <h3><span lang="en">Refurbished Laptop Store</span><span lang="ms">Kedai Laptop Rekondisi</span></h3>
+          <ul lang="en">
+            <li>Independently developed a Joget system for selling refurbished laptops, from front-end UI design to full system setup</li>
+            <li>Managed the whole development process end-to-end, from planning to implementation</li>
+            <li>Tested the system and fixed problems step by step until it worked</li>
+            <li>Worked with team members on the project documentation</li>
+          </ul>
+          <ul lang="ms">
+            <li>Membangunkan sendiri sistem Joget untuk menjual laptop rekondisi, daripada reka bentuk UI hingga penyediaan sistem sepenuhnya</li>
+            <li>Mengurus keseluruhan proses pembangunan, dari perancangan hingga pelaksanaan</li>
+            <li>Menguji sistem dan membetulkan masalah langkah demi langkah sehingga ia berfungsi</li>
+            <li>Bekerjasama dengan ahli kumpulan untuk dokumentasi projek</li>
+          </ul>
+          <div class="tags"><span>Joget</span><span>Low-code</span><span>UI Design</span></div>
+        </article>
+
+        <article class="paper">
+          <span class="paper-num"><span lang="en">05 · Networking Technologies · Solo</span><span lang="ms">05 · Teknologi Rangkaian · Solo</span></span>
+          <h3><span lang="en">Cisco Packet Tracer Skills Assessment</span><span lang="ms">Penilaian Kemahiran Cisco Packet Tracer</span></h3>
+          <ul lang="en">
+            <li>Set up basic security on three Cisco routers: hostnames, passwords and login banners</li>
+            <li>Configured a Cisco switch with passwords, remote access, password encryption and a management IP</li>
+            <li>Connected to devices through console cables and the terminal, and saved the device configurations</li>
+          </ul>
+          <ul lang="ms">
+            <li>Menyediakan keselamatan asas pada tiga router Cisco: nama hos, kata laluan dan banner log masuk</li>
+            <li>Mengkonfigurasi suis Cisco dengan kata laluan, akses jauh, penyulitan kata laluan dan IP pengurusan</li>
+            <li>Menyambung ke peranti melalui kabel konsol dan terminal, serta menyimpan konfigurasi peranti</li>
+          </ul>
+          <div class="tags"><span>Cisco Packet Tracer</span><span>Networking</span><span>CLI</span></div>
+        </article>
+
+        <article class="paper">
+          <span class="paper-num"><span lang="en">06 · Assignment Project</span><span lang="ms">06 · Projek Tugasan</span></span>
+          <h3><span lang="en">Haunted House: Text Adventure Game</span><span lang="ms">Haunted House: Permainan Pengembaraan Teks</span></h3>
+          <ul lang="en">
+            <li>Developed a choice-based text adventure game set in a haunted house</li>
+            <li>Implemented player choices and branching story paths based on user input</li>
+            <li>Used Python conditionals and user input, learning and troubleshooting with online resources and AI guidance</li>
+          </ul>
+          <ul lang="ms">
+            <li>Membangunkan permainan pengembaraan teks berasaskan pilihan dengan latar rumah berhantu</li>
+            <li>Melaksanakan pilihan pemain dan jalan cerita bercabang berdasarkan input pengguna</li>
+            <li>Menggunakan syarat dan input Python, sambil belajar dan menyelesaikan masalah dengan sumber dalam talian dan bimbingan AI</li>
+          </ul>
+          <div class="tags"><span>Python</span></div>
+        </article>
+      </div>
+
+      <div class="paper-controls">
+        <button class="btn" id="prevBtn"><span lang="en">← Previous</span><span lang="ms">← Sebelum</span></button>
+        <span id="paperCount">1 / 6</span>
+        <button class="btn" id="nextBtn"><span lang="en">Next →</span><span lang="ms">Seterusnya →</span></button>
+      </div>
+    </div>
+
+    <!-- Kosong: untuk video 3D nanti -->
+    <div class="projects-visual" id="projects-bg"></div>
+  </section>
+
+  <!-- MY EDITS -->
+  <section id="edits" class="edits">
+    <div class="edits-text">
+      <h2><span lang="en">My Video Game Edits</span><span lang="ms">Suntingan Video Permainan Saya</span></h2>
+      <p lang="en">In my free time I turn game cutscenes into cinematic story edits. I pick a song, find the lines that carry the story, and cut everything to the beat. I put the edit together in Concat, then finish it in CapCut with text and effects. My edits so far follow Leon in Resident Evil and Hugh & Diana in Pragmata.</p>
+      <p lang="ms">Pada masa lapang, saya menjadikan cutscene permainan sebagai suntingan cerita sinematik. Saya pilih lagu, cari dialog yang membawa cerita, dan potong semuanya mengikut rentak. Saya susun suntingan dalam Concat, kemudian siapkan dalam CapCut dengan teks dan kesan. Setakat ini, suntingan saya mengikuti Leon dalam Resident Evil serta Hugh & Diana dalam Pragmata.</p>
+      <div class="tags"><span>CapCut</span><span>Concat</span></div>
+      <a href="https://www.tiktok.com/@wkwkky2" class="btn" target="_blank"><span lang="en">Watch on TikTok</span><span lang="ms">Tonton di TikTok</span></a>
+    </div>
+
+    <div id="edits-bg"></div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class="education">
+    <div class="edu-left">
+      <h2><span lang="en">Education & Certificates</span><span lang="ms">Pendidikan & Sijil</span></h2>
+
+      <div class="tabs">
+        <button class="tab active" data-tab="tab-edu"><span lang="en">Education</span><span lang="ms">Pendidikan</span></button>
+        <button class="tab" data-tab="tab-cert"><span lang="en">Certificates</span><span lang="ms">Sijil</span></button>
+        <button class="tab" data-tab="tab-skills"><span lang="en">Skills</span><span lang="ms">Kemahiran</span></button>
+      </div>
+
+      <div class="tab-paper">
+        <div class="tab-panel active" id="tab-edu">
+          <div class="edu-item">
+            <h4>Asia Pacific University (APU)</h4>
+            <p><span lang="en">Diploma in ICT (Software Engineering)</span><span lang="ms">Diploma ICT (Kejuruteraan Perisian)</span></p>
+            <span class="date"><span lang="en">2024 – 2027 (expected)</span><span lang="ms">2024 – 2027 (jangkaan)</span></span>
+          </div>
+          <div class="edu-item">
+            <h4>SMK Muhibbah, Sandakan, Sabah</h4>
+            <p>Sijil Pelajaran Malaysia (SPM)</p>
+            <span class="date">2023</span>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="tab-cert">
+          <div class="edu-item">
+            <h4>Fortinet NSE 1 & NSE 2: Certified in Cybersecurity</h4>
+            <p lang="en">NSE 1: Cybersecurity and Cloud Fundamentals<br>NSE 2: Introduction to Next Generation Firewall</p>
+            <p lang="ms">NSE 1: Asas Keselamatan Siber dan Awan<br>NSE 2: Pengenalan kepada Next Generation Firewall</p>
+            <span class="date"><span lang="en">Oct 2026 · valid to Oct 2028</span><span lang="ms">Okt 2026 · sah hingga Okt 2028</span></span>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="tab-skills">
+          <div class="skill-group">
+            <h4><span lang="en">Programming</span><span lang="ms">Pengaturcaraan</span></h4>
+            <div class="tags"><span>Java</span><span>Python</span><span>PHP</span><span>HTML</span><span>CSS</span></div>
+          </div>
+          <div class="skill-group">
+            <h4><span lang="en">Database & Tools</span><span lang="ms">Pangkalan Data & Alatan</span></h4>
+            <div class="tags"><span>MySQL</span><span>phpMyAdmin</span><span>XAMPP</span><span>VS Code</span><span>NetBeans</span><span>GitHub</span></div>
+          </div>
+          <div class="skill-group">
+            <h4><span lang="en">Security & Networking</span><span lang="ms">Keselamatan & Rangkaian</span></h4>
+            <div class="tags"><span>VMware</span><span>Nessus</span><span>Volatility</span><span>Kali Linux</span><span>Packet Tracer</span></div>
+          </div>
+          <div class="skill-group">
+            <h4><span lang="en">Design & Low-code</span><span lang="ms">Reka Bentuk & Low-code</span></h4>
+            <div class="tags"><span>Joget</span><span>Figma</span><span>Canva</span></div>
+          </div>
+          <div class="skill-group">
+            <h4><span lang="en">Languages</span><span lang="ms">Bahasa</span></h4>
+            <p lang="en">Malay (fluent) · English (conversational)</p>
+            <p lang="ms">Bahasa Melayu (fasih) · Bahasa Inggeris (perbualan)</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Kosong: untuk benda 3D nanti -->
+    <div class="edu-visual" id="edu-bg"></div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <div id="contact-bg"></div>
+    <div class="postcard">
+      <div class="postcard-left">
+        <h2 lang="en">Let's work<br><span class="circle">together.</span></h2>
+        <h2 lang="ms">Jom bekerja<br><span class="circle">bersama.</span></h2>
+        <p class="message" lang="en">Thanks for visiting my portfolio! I'm open to internship and junior roles in web development, software development and cybersecurity. Drop me a message, I'd love to hear from you.</p>
+        <p class="message" lang="ms">Terima kasih kerana melawat portfolio saya! Saya terbuka untuk latihan industri dan jawatan junior dalam pembangunan web, pembangunan perisian dan keselamatan siber. Hantarlah mesej, saya gembira mendengar daripada anda.</p>
+        <p class="signature">— Douglas Dyson</p>
+      </div>
+
+      <div class="postcard-right">
+        <div class="stamp">DD</div>
+
+        <div class="contact-links">
+          <a href="mailto:douglasdyson58@gmail.com">
+            <span class="icon">✉️</span><span class="text">douglasdyson58@gmail.com</span>
+          </a>
+          <a href="https://www.linkedin.com/in/douglas-dyson-laimin-85080b343" target="_blank">
+            <span class="icon">💼</span><span class="text">LinkedIn</span>
+          </a>
+          <a href="https://github.com/douglas7876" target="_blank">
+            <span class="icon">💻</span><span class="text">GitHub</span>
+          </a>
+          <a href="https://www.tiktok.com/@wkwkky2" target="_blank">
+            <span class="icon">🎬</span><span class="text">TikTok</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Three.js: muat terus dari internet -->
+<script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+    }
+  }
+</script>
+<script type="module" src="island3d.js"></script>
+<script type="module" src="bg3d.js"></script>
+
+  <script src="script.js"></script>
+</body>
+</html>
